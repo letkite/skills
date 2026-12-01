@@ -1,6 +1,6 @@
 {
   "name": "letkite",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Skills for LetKite users: build and run fleets and agent pools on your own machines, deploy apps to your servers, and make the sites you ship easy to find.",
   "author": {
     "name": "LetKite",
