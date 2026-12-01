@@ -12,6 +12,7 @@ ccw ccw-01 'cd myrepo && claude -p "<task>" --model sonnet --permission-mode acc
 - On layouts A, B and D the worker is its own node: run `ccw` there (or `runuser -l <worker> -c '...'` where `ccw` isn't installed).
 - `--output-format json` returns `result`, `is_error`, `total_cost_usd` (API-key workers), `num_turns` and `session_id`; `--resume <session_id>` continues the same conversation.
 - Write the task like an issue: goal, repo and branch, constraints, how to verify, what to report. Workers know nothing about your conversation.
+- **One conversation per task.** A big task starts a new conversation; its follow-ups (review comments, CI fixes, tweaks) resume that conversation instead of starting fresh; it is closed with a summary when the task ends. Keep a ledger of open tasks on the worker. How, for Claude Code and Codex: [sessions.md](sessions.md).
 
 Interactive, when a task needs back-and-forth:
 

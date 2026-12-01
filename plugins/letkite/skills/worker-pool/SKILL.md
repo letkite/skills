@@ -156,6 +156,7 @@ Report the pool to the person:
 How to send work and look after the pool is in [references/operate.md](references/operate.md). It covers:
 
 - non-interactive `claude -p` jobs through `job_start`;
+- one conversation per task: a big task starts a new one, its follow-ups resume it, and it is closed when the task ends ([references/sessions.md](references/sessions.md));
 - interactive sessions through `terminal_open`;
 - picking models by alias (`haiku`, `sonnet`, `opus`);
 - cost control, upgrades, adding and removing workers, and teardown.
